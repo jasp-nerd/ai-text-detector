@@ -1,0 +1,8 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "max_length": 256,
+  "labels": {
+    "0": "Human",
+    "1": "AI-generated"
+  }
+}

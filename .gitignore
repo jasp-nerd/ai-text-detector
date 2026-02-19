@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.so
+
+venv/
+.venv/
+
+# model weights are too large for git
+model/model.safetensors
+model/*.bin
+model/*.onnx
+model/*.pt
+model/*.pth
+
+.ipynb_checkpoints/
+
+.vscode/
+.idea/
+*.swp
+*~
+
+.DS_Store
+Thumbs.db
+
+flagged/
+
+.env
